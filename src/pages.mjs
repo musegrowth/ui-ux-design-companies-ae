@@ -68,7 +68,7 @@ const footer = `<footer class="foot"><div class="wrap">
   <p>${Num(n)} UI/UX design companies with a base in UAE, scored on public evidence. Last checked ${site.reviewed}.</p></div>
   <div><h2>Industry</h2><ul>${industries.map((l) => `<li><a href="/${l.slug}/">${esc(l.name)}</a></li>`).join("")}</ul></div>
   <div><h2>Region</h2><ul>${regions.map((l) => `<li><a href="/${l.slug}/">${esc(l.name)}</a></li>`).join("")}</ul></div>
-  <div><h2>This site</h2><ul><li><a href="/">Full ranking</a></li><li><a href="/how-we-rank/">How we rank</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+  <div><h2>This site</h2><ul><li><a href="/">Full ranking</a></li><li><a href="/how-we-rank/">How we rank</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/sitemap/">Sitemap</a></li></ul></div>
   <p class="legal">© ${site.year} ${site.name}. Company names and logos belong to their owners.</p>
 </div></footer>`;
 
@@ -347,6 +347,22 @@ const contact = plain(
 </dl></div></section>`,
 );
 
+const mapBlock = (name, links) =>
+  `<div class="two"><h2>${name}</h2><ul class="map">${links.map(([href, label]) => `<li><a href="${href}">${esc(label)}</a></li>`).join("")}</ul></div>`;
+const sitemap = plain(
+  "/sitemap/",
+  "Sitemap: UI/UX Design Companies AE",
+  "Every page and company profile in this directory of UI/UX design companies in UAE, in one list.",
+  "Sitemap",
+  "Every page and company profile on this site.",
+  `<section class="sec"><div class="wrap maps">${[
+    mapBlock("Main pages", [["/", "Full ranking"], ["/how-we-rank/", "How we rank"], ["/about/", "About"], ["/contact/", "Contact"]]),
+    mapBlock("Region", regions.map((l) => [`/${l.slug}/`, l.name])),
+    mapBlock("Industry", industries.map((l) => [`/${l.slug}/`, l.name])),
+    mapBlock("Company profiles", companies.map((c) => [`/#${c.slug}`, c.name])),
+  ].join("")}</div></section>`,
+);
+
 const notFound = page({
   path: "/404",
   title: "Page not found",
@@ -355,4 +371,4 @@ const notFound = page({
   body: `<section class="hero small"><div class="wrap"><div class="hero-t"><h1>We can't find that page</h1><p class="lede">The address may be wrong, or the page may have moved.</p><p class="btns"><a class="btn cta" href="/">Go to the ranking</a></p></div></div></section>`,
 });
 
-export const pages = [home, ...lists.map(listPage), howWeRank, about, contact, notFound];
+export const pages = [home, ...lists.map(listPage), howWeRank, about, contact, sitemap, notFound];

@@ -21,6 +21,7 @@ Needs Node 18 or later. Nothing to install.
 | `/ui-ux-companies-in-dubai/`, `/ui-ux-companies-in-abu-dhabi/`, `/ui-ux-companies-in-sharjah/` | One region |
 | `/how-we-rank/` | The six checks and every company's points |
 | `/about/`, `/contact/` | About and contact |
+| `/sitemap/` | Links to every page and profile. The file for search engines is `/sitemap.xml` |
 
 The build also writes `sitemap.xml`, `robots.txt` and `404.html`. It stops if an internal link, logo or score is missing.
 
