@@ -1,0 +1,4 @@
+/dist/
+/node_modules/
+/public/logos/*.ico
+.DS_Store
