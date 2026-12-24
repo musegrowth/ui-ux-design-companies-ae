@@ -115,8 +115,7 @@ img { display: block; }
 .pause:hover { color: var(--black); }
 .slide { display: flex; margin-top: 1.75rem; overflow: hidden; -webkit-mask: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
 .slide ul { flex: none; display: flex; gap: 3rem; padding-right: 3rem; animation: slide 36s linear infinite; }
-.slide li { display: flex; align-items: center; gap: 0.7rem; font-weight: 600; white-space: nowrap; padding-block: 0.5rem; opacity: 0.6; transition: opacity 0.2s; }
-.slide li:hover { opacity: 1; }
+.slide li { display: flex; align-items: center; gap: 0.7rem; font-weight: 600; white-space: nowrap; padding-block: 0.5rem; }
 .slide .logo { border: 0; }
 .slide:hover ul, .slide.paused ul { animation-play-state: paused; }
 @keyframes slide { to { transform: translateX(-100%); } }
