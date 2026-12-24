@@ -352,14 +352,13 @@ const mapBlock = (name, links) =>
 const sitemap = plain(
   "/sitemap/",
   "Sitemap: UI/UX Design Companies AE",
-  "Every page and company profile in this directory of UI/UX design companies in UAE, in one list.",
+  "Every page in this directory of UI/UX design companies in UAE: the full ranking, the region and industry lists, and how we rank.",
   "Sitemap",
-  "Every page and company profile on this site.",
+  "Every page on this site.",
   `<section class="sec"><div class="wrap maps">${[
     mapBlock("Main pages", [["/", "Full ranking"], ["/how-we-rank/", "How we rank"], ["/about/", "About"], ["/contact/", "Contact"]]),
     mapBlock("Region", regions.map((l) => [`/${l.slug}/`, l.name])),
     mapBlock("Industry", industries.map((l) => [`/${l.slug}/`, l.name])),
-    mapBlock("Company profiles", companies.map((c) => [`/#${c.slug}`, c.name])),
   ].join("")}</div></section>`,
 );
 
