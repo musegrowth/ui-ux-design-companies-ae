@@ -4,7 +4,7 @@
 
 export const lists = [
   {
-    slug: "fintech",
+    slug: "industries/fintech",
     kind: "industry",
     name: "Fintech & banking",
     h1: "UI/UX Design Companies in UAE for Fintech and Banking",
@@ -29,7 +29,7 @@ export const lists = [
     ],
   },
   {
-    slug: "government",
+    slug: "industries/government",
     kind: "industry",
     name: "Government & public services",
     h1: "UI/UX Design Companies in UAE for Government Services",
@@ -51,7 +51,7 @@ export const lists = [
     ],
   },
   {
-    slug: "real-estate",
+    slug: "industries/real-estate",
     kind: "industry",
     name: "Real estate",
     h1: "UI/UX Design Companies in UAE for Real Estate",
@@ -73,7 +73,7 @@ export const lists = [
     ],
   },
   {
-    slug: "healthcare",
+    slug: "industries/healthcare",
     kind: "industry",
     name: "Healthcare",
     h1: "UI/UX Design Companies in UAE for Healthcare",
@@ -93,7 +93,7 @@ export const lists = [
     ],
   },
   {
-    slug: "ecommerce",
+    slug: "industries/ecommerce",
     kind: "industry",
     name: "E-commerce & retail",
     h1: "UI/UX Design Companies in UAE for E-commerce",
@@ -115,7 +115,7 @@ export const lists = [
     ],
   },
   {
-    slug: "travel-hospitality",
+    slug: "industries/travel-hospitality",
     kind: "industry",
     name: "Travel & hospitality",
     h1: "UI/UX Design Companies in UAE for Travel and Hospitality",
