@@ -238,7 +238,11 @@ const home = page({
   <p class="sub">Facts come from each company's own website and its Clutch profile, checked on ${site.reviewed}.</p>
   ${companies.slice(0, shown).map(profile).join("\n")}
   <div id="more">${companies.slice(shown).map(profile).join("\n")}</div>
-  <button class="more-btn" type="button" aria-controls="more" aria-expanded="true" data-more="Show ${n - shown} more companies" data-less="Show fewer companies" hidden></button>
+  <div class="more-bar" hidden>
+    <div class="more-who"><span class="more-logos" aria-hidden="true">${companies.slice(shown).map((c) => logo(c, 40)).join("")}</span>
+    <p>${companies.slice(shown, shown + 3).map((c) => esc(c.name)).join(", ")} and ${num(n - shown - 3)} others</p></div>
+    <button class="more-btn" type="button" aria-controls="more" aria-expanded="true" data-more="Show ${n - shown} more companies" data-less="Show fewer companies"></button>
+  </div>
 </div></section>
 
 <section class="sec ink"><div class="wrap">

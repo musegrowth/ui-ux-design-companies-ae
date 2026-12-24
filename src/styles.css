@@ -131,12 +131,18 @@ tbody tr:hover { background: var(--grey); }
 .sc { font: 600 1.0625rem/1 var(--head); color: var(--green-dark); }
 
 /* Profiles */
-.more-btn { display: block; width: 100%; font: 600 1rem/1 var(--head); color: var(--green-dark); background: var(--green-soft); border: 0; border-radius: 6px; padding: 1.25rem 1.5rem; cursor: pointer; }
+.more-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem 2rem; border-top: 2px solid var(--black); padding-top: 2rem; }
+.more-logos { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.more-who p { color: var(--soft); margin-top: 0.75rem; }
+.more-btn { display: inline-flex; align-items: center; gap: 0.85rem; font: 600 1rem/1 var(--head); color: var(--white); background: var(--green); border: 0; border-radius: 6px; padding: 1.1rem 1.5rem; cursor: pointer; }
+.more-btn:hover { background: var(--green-dark); }
+.more-btn::after { content: ""; width: 0.5em; height: 0.5em; border: solid currentColor; border-width: 0 2px 2px 0; rotate: 45deg; translate: 0 -0.15em; }
+.more-bar.open { justify-content: center; }
+.more-bar.open .more-who { display: none; }
+.more-bar.open .more-btn::after { rotate: 225deg; translate: 0 0.15em; }
 #more:focus { outline: 0; }
-.more-btn:hover { background: #d3ebdd; }
 .co { border-top: 2px solid var(--black); padding-block: 2rem 3.25rem; }
 .sub + .co { margin-top: 2.5rem; }
-.co:last-child { padding-bottom: 0; }
 .co:target .total { background: var(--green); color: var(--white); }
 .co-head { display: flex; align-items: center; gap: 1.1rem; }
 .co-head h3 { font-size: clamp(1.375rem, 2.6vw, 1.75rem); letter-spacing: -0.02em; line-height: 1.25; }
@@ -229,6 +235,9 @@ tbody tr:hover { background: var(--grey); }
   .menu { position: static; background: none; border: 0; padding: 0 0 0.75rem 0.5rem; }
   .menu a, .menu a:hover, .menu [aria-current] { color: #d6d6d6; background: none; }
   .picks, .notes { grid-template-columns: minmax(0, 1fr); }
+  .more-logos { gap: 0.4rem; }
+  .more-logos img { width: 1.75rem; height: 1.75rem; }
+  .more-btn { width: 100%; justify-content: center; }
   .guide > li { grid-template-columns: 2.25rem minmax(0, 1fr); gap: 1.25rem 0.75rem; }
   .num { font-size: 2rem; }
   .do { grid-column: 2; }
