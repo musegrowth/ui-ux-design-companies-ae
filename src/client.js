@@ -67,3 +67,42 @@ if (panel && sw) {
     }),
   );
 }
+
+// Home page: keep the lower-ranked profiles closed until asked for. A link to
+// one of them, or a find-in-page match, opens the list.
+const more = document.getElementById("more");
+const moreBtn = document.querySelector(".more-btn");
+if (more && moreBtn) {
+  const set = (open) => {
+    if (open) more.removeAttribute("hidden");
+    else more.setAttribute("hidden", "until-found");
+    moreBtn.setAttribute("aria-expanded", open);
+    moreBtn.textContent = open ? moreBtn.dataset.less : moreBtn.dataset.more;
+  };
+  const target = (hash) => {
+    const el = hash.length > 1 && document.getElementById(decodeURIComponent(hash.slice(1)));
+    return el && more.contains(el) ? el : null;
+  };
+  // Keep the page still: the first new profile appears where the button was.
+  const top = (el) => el.getBoundingClientRect().top;
+  moreBtn.addEventListener("click", () => {
+    const open = moreBtn.getAttribute("aria-expanded") !== "true";
+    const y = top(moreBtn);
+    set(open);
+    window.scrollBy({ top: top(open ? more : moreBtn) - y, behavior: "instant" });
+    if (open) {
+      more.tabIndex = -1;
+      more.focus({ preventScroll: true });
+    }
+  });
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest?.("a[href*='#']");
+    if (a && a.pathname === location.pathname && target(a.hash)) set(true);
+  });
+  window.addEventListener("hashchange", () => target(location.hash) && set(true));
+  more.addEventListener("beforematch", () => set(true));
+  moreBtn.hidden = false;
+  set(Boolean(target(location.hash)));
+  // Closing the list changes the page height, so go to the linked spot again.
+  if (location.hash.length > 1) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({ behavior: "instant" });
+}

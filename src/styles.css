@@ -29,7 +29,7 @@ a { color: var(--green); text-underline-offset: 0.2em; text-decoration-thickness
 a:hover { color: var(--green-dark); text-decoration-thickness: 2px; }
 b { font-weight: 600; }
 img { display: block; }
-[hidden] { display: none !important; }
+[hidden]:not([hidden="until-found"]) { display: none !important; }
 :focus-visible { outline: 3px solid var(--green); outline-offset: 3px; border-radius: 2px; }
 .wrap { width: min(100% - 2.5rem, 72rem); margin-inline: auto; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
@@ -131,6 +131,9 @@ tbody tr:hover { background: var(--grey); }
 .sc { font: 600 1.0625rem/1 var(--head); color: var(--green-dark); }
 
 /* Profiles */
+.more-btn { display: block; width: 100%; font: 600 1rem/1 var(--head); color: var(--green-dark); background: var(--green-soft); border: 0; border-radius: 6px; padding: 1.25rem 1.5rem; cursor: pointer; }
+#more:focus { outline: 0; }
+.more-btn:hover { background: #d3ebdd; }
 .co { border-top: 2px solid var(--black); padding-block: 2rem 3.25rem; }
 .sub + .co { margin-top: 2.5rem; }
 .co:last-child { padding-bottom: 0; }

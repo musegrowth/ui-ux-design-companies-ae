@@ -144,6 +144,8 @@ const scoreBars = (c) => `<dl class="bars">${checks
   .map((k) => `<div><dt>${k.name}</dt><dd><span class="bar" style="--v:${c.points[k.key] * 10}%"></span><span class="n">${c.points[k.key]}</span></dd></div>`)
   .join("")}</dl>`;
 
+// Profiles shown on the home page before the "Show more" button.
+const shown = 6;
 const profile = (c) => `<article class="co" id="${c.slug}">
   <div class="co-head">
     ${logo(c, 56)}
@@ -234,7 +236,9 @@ const home = page({
 <section class="sec"><div class="wrap">
   <h2>What each company is good at</h2>
   <p class="sub">Facts come from each company's own website and its Clutch profile, checked on ${site.reviewed}.</p>
-  ${companies.map(profile).join("\n")}
+  ${companies.slice(0, shown).map(profile).join("\n")}
+  <div id="more">${companies.slice(shown).map(profile).join("\n")}</div>
+  <button class="more-btn" type="button" aria-controls="more" aria-expanded="true" data-more="Show ${n - shown} more companies" data-less="Show fewer companies" hidden></button>
 </div></section>
 
 <section class="sec ink"><div class="wrap">
