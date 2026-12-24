@@ -103,7 +103,7 @@ img { display: block; }
 .sec { padding-block: var(--gap); }
 .grey { background: var(--grey); }
 .ink { background: var(--black); color: var(--white); }
-.sub { color: var(--soft); margin-top: 0.75rem; max-width: 42rem; }
+.sub { color: var(--soft); margin-top: 0.75rem; text-wrap: pretty; }
 .two { display: grid; grid-template-columns: minmax(0, 20rem) minmax(0, 1fr); gap: 2rem clamp(2rem, 6vw, 5.5rem); align-items: start; }
 .two > div > h2 + p { margin-block: 0.75rem; color: var(--soft); }
 
