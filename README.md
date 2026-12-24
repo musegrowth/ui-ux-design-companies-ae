@@ -28,7 +28,7 @@ The build also writes `sitemap.xml`, `robots.txt` and `404.html`. It stops if an
 
 | What | File |
 | --- | --- |
-| Domain, email, year, review date | `src/data/site.mjs` |
+| Domain, email, year, review date, links to other sites on/off (`linkOut`) | `src/data/site.mjs` |
 | Companies: facts, text, sources | `src/data/companies.mjs` |
 | Checks, and how facts become points | `src/data/checks.mjs` |
 | Industry and region pages | `src/data/lists.mjs` |

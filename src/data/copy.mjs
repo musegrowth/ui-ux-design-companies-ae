@@ -39,5 +39,5 @@ export const faqs = [
   { q: "Can a company pay to rank higher?", a: "No. Places and scores can't be bought. The score comes from six checks, and the points for every company are on the How we rank page." },
   { q: "Why is a well-known company missing?", a: "A company needs a UAE base shown on its own website. Some that appear in UAE lists on Clutch have no UAE office on their own site, so we left them out. If we missed one, send us the link." },
   { q: "Do these companies design in Arabic?", a: "{{ARABIC}} show Arabic interface work in published projects. Others offer it as a service without showing an example. Each profile gives an Arabic score." },
-  { q: "How often is the ranking updated?", a: "Every three months. The facts on this page were last checked on {{REVIEWED}}. Clutch ratings and prices change, so check the linked source before you decide." },
+  { q: "How often is the ranking updated?", a: "Every three months. The facts on this page were last checked on {{REVIEWED}}. Clutch ratings and prices change, so check the company's Clutch profile before you decide." },
 ];

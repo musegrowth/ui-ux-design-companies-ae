@@ -119,7 +119,7 @@ const itemList = (name, rows) => ({
   itemListElement: rows.map((c, i) => ({
     "@type": "ListItem",
     position: i + 1,
-    item: { "@type": "Organization", name: c.name, url: c.website, address: { "@type": "PostalAddress", addressLocality: c.city, addressCountry: "AE" } },
+    item: { "@type": "Organization", name: c.name, ...(site.linkOut && { url: c.website }), address: { "@type": "PostalAddress", addressLocality: c.city, addressCountry: "AE" } },
   })),
 });
 const crumbs = (name, path) => ({
@@ -155,7 +155,7 @@ const profile = (c) => `<article class="co" id="${c.slug}">
       <p class="best"><b>Best for</b> ${esc(c.bestFor[0].toLowerCase() === c.bestFor[0] || /^(SaaS|E-learning)/.test(c.bestFor) ? c.bestFor : c.bestFor[0].toLowerCase() + c.bestFor.slice(1))}.</p>
       ${c.text.map((t) => `<p>${esc(t)}</p>`).join("")}
       <p class="nofit"><b>Look elsewhere if</b> ${esc(c.notFit)}</p>
-      <p class="src"><b>Sources</b> ${c.sources.map(([l, u]) => `<a href="${esc(u)}" rel="noopener">${esc(l)}</a>`).join(", ")}</p>
+      <p class="src"><b>Sources</b> ${c.sources.map(([l, u]) => site.linkOut ? `<a href="${esc(u)}" rel="noopener">${esc(l)}</a>` : esc(l)).join(", ")}</p>
     </div>
     <div class="co-side">
       ${scoreBars(c)}
@@ -212,7 +212,7 @@ const home = page({
   body: `<section class="hero"><div class="wrap">
   <div class="hero-t">
     <h1>${homeTitle}</h1>
-    <p class="lede">${Num(n)} companies with a base in UAE, scored on six things you can check yourself. Each profile links to its sources and says who should look elsewhere.</p>
+    <p class="lede">${Num(n)} companies with a base in UAE, scored on six things you can check yourself. Each profile lists its sources and says who should look elsewhere.</p>
     <p class="btns"><a class="btn cta" href="#ranking">Compare all ${n}</a><a class="btn ghost" href="/how-we-rank/">How we rank</a></p>
   </div>
   ${flip}
