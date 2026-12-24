@@ -153,14 +153,12 @@ const platforms = [
   ["Behance", "behance"],
   ["Nielsen Norman", "nielsen-norman"],
   ["UX Collective", "ux-collective"],
-  ["It's Nice That", "its-nice-that"],
-  ["Fast Company", "fast-company"],
   ["App Store / Play", "app-store", "google-play"],
   ["Google Maps", "google-maps"],
 ];
 const platformRow = (extra = "") => `<ul${extra}>${platforms.map(([name, ...files]) => `<li>${files.map((f) => logo({ logo: `platform-${f}.png` }, 28)).join("")}${esc(name)}</li>`).join("")}</ul>`;
 const platformSlide = `<section class="from"><div class="wrap split"><div><h2>Check any company yourself</h2>
-  <p class="sub">Ten places to see a company's reviews, work, apps and office, and to read about good design.</p></div>
+  <p class="sub">${Num(platforms.length)} places to see a company's reviews, work, apps and office, and to read about good design.</p></div>
   <button class="pause" type="button" hidden>Pause</button></div>
   <div class="slide">${platformRow()}${platformRow(' aria-hidden="true"').repeat(2)}</div></section>`;
 
