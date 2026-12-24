@@ -48,11 +48,14 @@ npx lighthouse https://example.com --only-categories=accessibility
 
 **Each quarter:** check every fact again, then update `reviewed` and `reviewedISO` in `site.mjs`.
 
-## Hosting
+## Hosting on Cloudflare
 
-`dist/` works on any static host. On Cloudflare Pages use build command `npm run build` and output directory `dist`.
+The site runs on Cloudflare Workers as static files. Settings are in `wrangler.jsonc`. Every push to `main` builds and deploys:
 
-Set the real domain and email in `src/data/site.mjs` before launch. Canonical links, the sitemap, structured data and the contact page use them.
+- Build command: `npm run build`
+- Deploy command: `npx wrangler deploy`
+
+The site's address is `https://www.uiuxdesigncompanies.ae`. The bare domain redirects to it with a Redirect Rule in the Cloudflare dashboard. Canonical links, the sitemap and structured data use the address in `src/data/site.mjs`.
 
 ## Design
 

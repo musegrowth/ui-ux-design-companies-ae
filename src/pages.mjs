@@ -49,7 +49,7 @@ const navItem = (path, href, label) => `<a href="${href}"${path === href ? ' ari
 const drop = (path, label, items) =>
   `<details><summary>${label}</summary><div class="menu">${items.map((l) => navItem(path, `/${l.slug}/`, esc(l.name))).join("")}</div></details>`;
 
-const mark = `<svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="#c8102e" d="M2 3h8v26H2z"/><path fill="#00843d" d="M12 3h18v8H12z"/><path fill="#fff" d="M12 12h18v8H12z"/><path fill="#8a8a8a" d="M12 21h18v8H12z"/></svg>`;
+const mark = `<svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#00843d"/><path fill="#fff" stroke="#fff" stroke-width="1.6" stroke-linejoin="round" d="M9.5 6.2v18.3l4.7-4.3 3 6.6 3.5-1.6-2.9-6.4 6.3-.5z"/></svg>`;
 
 const header = (path) => `<a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
@@ -91,7 +91,9 @@ ${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" hr
 <meta property="og:image" content="${site.url}/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#000000">
-<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">

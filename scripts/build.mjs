@@ -19,7 +19,7 @@ const logos = new Set(await readdir(join(root, "public/logos")));
 for (const p of pages) {
   // Catch broken internal links and missing logos before they ship.
   for (const [, href] of p.html.matchAll(/href="(\/[^"#]*)/g)) {
-    if (!paths.has(href) && !/\.(css|svg|png|xml)$/.test(href)) throw new Error(`${p.path}: broken link ${href}`);
+    if (!paths.has(href) && !/\.(css|svg|png|xml|ico)$/.test(href)) throw new Error(`${p.path}: broken link ${href}`);
   }
   for (const [, id] of p.html.matchAll(/href="\/?#([^"]+)"/g)) {
     if (!pages[0].html.includes(`id="${id}"`) && !p.html.includes(`id="${id}"`)) throw new Error(`${p.path}: no #${id}`);
