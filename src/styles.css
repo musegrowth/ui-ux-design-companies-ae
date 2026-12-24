@@ -113,12 +113,15 @@ img { display: block; }
 .from .sub { margin-top: 0.4rem; }
 .pause { font: 600 0.9375rem/1 var(--body); color: var(--soft); background: none; border: 0; padding: 0.7rem 0; cursor: pointer; text-decoration: underline; text-underline-offset: 0.25em; }
 .pause:hover { color: var(--black); }
-.slide { display: flex; margin-top: 1.75rem; overflow: hidden; -webkit-mask: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
-.slide ul { flex: none; display: flex; gap: 3rem; padding-right: 3rem; animation: slide 36s linear infinite; }
+.slide { position: relative; margin-top: 1.75rem; overflow: hidden; }
+.slide::before, .slide::after { content: ""; position: absolute; z-index: 1; inset: 0 auto 0 0; width: 6%; background: linear-gradient(90deg, #fff, #fff0); pointer-events: none; }
+.slide::after { inset: 0 0 0 auto; background: linear-gradient(-90deg, #fff, #fff0); }
+/* One layer moves by exactly one of its three identical rows, then repeats. */
+.track { display: flex; width: max-content; will-change: transform; animation: slide 40s linear infinite; }
+.slide ul { flex: none; display: flex; gap: 3rem; padding-right: 3rem; }
 .slide li { display: flex; align-items: center; gap: 0.7rem; font-weight: 600; white-space: nowrap; padding-block: 0.5rem; }
 .slide .logo { border: 0; }
-.slide:hover ul, .slide.paused ul { animation-play-state: paused; }
-@keyframes slide { to { transform: translateX(-100%); } }
+@keyframes slide { to { transform: translate3d(-33.3333%, 0, 0); } }
 
 /* Tabs and picks */
 .split { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1.25rem 2rem; }
@@ -266,6 +269,7 @@ tbody tr:hover { background: var(--grey); }
   html { scroll-behavior: auto; }
   .turn { animation: none; }
   .pause, .slide ul + ul { display: none; }
-  .slide { -webkit-mask: none; mask: none; }
-  .slide ul { flex: none; width: min(100% - 2.5rem, 72rem); flex-wrap: wrap; gap: 0.75rem 2.5rem; margin-inline: auto; padding: 0; animation: none; }
+  .slide::before, .slide::after { display: none; }
+  .track { display: block; width: auto; animation: none; }
+  .slide ul { flex: none; width: min(100% - 2.5rem, 72rem); flex-wrap: wrap; gap: 0.75rem 2.5rem; margin-inline: auto; padding: 0; }
 }

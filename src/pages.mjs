@@ -160,7 +160,7 @@ const platformRow = (extra = "") => `<ul${extra}>${platforms.map(([name, ...file
 const platformSlide = `<section class="from"><div class="wrap split"><div><h2>Check any company yourself</h2>
   <p class="sub">${Num(platforms.length)} places to see a company's reviews, work, apps and office, and to read about good design.</p></div>
   <button class="pause" type="button" hidden>Pause</button></div>
-  <div class="slide">${platformRow()}${platformRow(' aria-hidden="true"').repeat(2)}</div></section>`;
+  <div class="slide"><div class="track">${platformRow()}${platformRow(' aria-hidden="true"').repeat(2)}</div></div></section>`;
 
 // Profiles shown on the home page before the "Show more" button.
 const shown = 6;

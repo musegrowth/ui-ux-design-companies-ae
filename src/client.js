@@ -109,10 +109,33 @@ if (more && moreBtn) {
   if (location.hash.length > 1) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({ behavior: "instant" });
 }
 
-// Pause button for the sliding row of platforms
+// Sliding row of platforms: ease to a stop on hover or Pause, and back again.
 const slide = document.querySelector(".slide");
 const pause = document.querySelector(".pause");
-if (slide && pause) {
+const run = slide?.querySelector(".track").getAnimations?.()[0];
+if (run && pause) {
+  let stopped = false;
+  let over = false;
+  let frame;
+  const ease = () => {
+    cancelAnimationFrame(frame);
+    const from = run.playbackRate;
+    const to = stopped || over ? 0 : 1;
+    let start;
+    const step = (now) => {
+      start ??= now;
+      const t = Math.min((now - start) / 500, 1);
+      run.playbackRate = from + (to - from) * t * (2 - t);
+      if (t < 1) frame = requestAnimationFrame(step);
+    };
+    frame = requestAnimationFrame(step);
+  };
+  slide.addEventListener("pointerenter", (e) => e.pointerType === "mouse" && ((over = true), ease()));
+  slide.addEventListener("pointerleave", () => ((over = false), ease()));
   pause.hidden = false;
-  pause.addEventListener("click", () => (pause.textContent = slide.classList.toggle("paused") ? "Play" : "Pause"));
+  pause.addEventListener("click", () => {
+    stopped = !stopped;
+    pause.textContent = stopped ? "Play" : "Pause";
+    ease();
+  });
 }
