@@ -166,7 +166,7 @@ tbody tr:hover { background: var(--grey); }
 
 /* Definition lists, FAQ, notes, prose */
 .checks > div { padding-block: 1.15rem; border-top: 1px solid var(--line); }
-.checks > div:first-child, .faq details:first-child, .note:first-child { border-top: 0; padding-top: 0; }
+.checks > div:first-child, .faq details:first-child { border-top: 0; padding-top: 0; }
 .checks dt { font: 600 1.0625rem/1.4 var(--head); }
 .checks dd { margin-top: 0.3rem; max-width: 42rem; }
 .checks .scale { color: var(--soft); font-size: 0.9688rem; }
@@ -174,10 +174,14 @@ tbody tr:hover { background: var(--grey); }
 .faq summary { font: 600 1.0625rem/1.4 var(--head); cursor: pointer; }
 .faq summary::marker { color: var(--green); }
 .faq p { margin-top: 0.7rem; max-width: 42rem; }
-.note { display: flex; gap: 1.1rem; padding-block: 1.4rem; border-top: 1px solid #d3d3d3; }
-.note p { max-width: 40rem; margin-top: 0.25rem; }
-.more { font-size: 0.9375rem; }
-.also { border-top: 2px solid var(--black); padding-top: 1.4rem; max-width: 42rem; }
+.notes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(2rem, 5vw, 4.5rem); margin-top: 2rem; border-top: 2px solid var(--black); }
+.note { position: relative; display: flex; gap: 1.1rem; padding-block: 1.5rem; border-bottom: 1px solid #d3d3d3; }
+.note h3 a { color: var(--green); text-decoration: none; }
+.note h3 a::after { content: ""; position: absolute; inset: 0; }
+.note:hover h3 a { color: var(--green-dark); text-decoration: underline; text-decoration-thickness: 2px; }
+.note p { color: #4a4a4a; margin-top: 0.2rem; text-wrap: pretty; }
+.note .place { color: var(--black); font-weight: 600; }
+.also { margin-top: 2rem; text-wrap: pretty; }
 .prose { max-width: 42rem; }
 .prose > * + * { margin-top: 1rem; }
 .prose h3 { margin-top: 2rem; }
@@ -216,7 +220,7 @@ tbody tr:hover { background: var(--grey); }
   .nav [aria-current] { box-shadow: none; font-weight: 600; }
   .menu { position: static; background: none; border: 0; padding: 0 0 0.75rem 0.5rem; }
   .menu a, .menu a:hover, .menu [aria-current] { color: #d6d6d6; background: none; }
-  .guide, .picks { grid-template-columns: minmax(0, 1fr); }
+  .guide, .picks, .notes { grid-template-columns: minmax(0, 1fr); }
   .foot .wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .foot-lead { grid-column: 1 / -1; }
   .md { display: none; }

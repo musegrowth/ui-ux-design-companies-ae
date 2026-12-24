@@ -257,6 +257,11 @@ const home = page({
 
 /* ---------- Industry and region pages ---------- */
 
+const note = (c, entry) => {
+  const [place, detail] = Array.isArray(entry) ? entry : [null, entry];
+  return `<li class="note">${logo(c, 48)}<div><h3><a href="/#${c.slug}">${esc(c.name)}</a></h3>${place ? `<p class="place">${esc(place)}</p>` : ""}<p>${esc(detail)}</p></div></li>`;
+};
+
 const listPage = (l) => {
   const rows = inList(l);
   const path = `/${l.slug}/`;
@@ -273,11 +278,11 @@ const listPage = (l) => {
   <p class="sub">Each score is the average of six checks marked out of ten: UX focus, research evidence, Arabic interfaces, accessibility, client reviews and work in UAE. ${esc(l.compare)} See <a href="/how-we-rank/">how we rank each company</a>.</p>
   ${table(rows, l.h1)}
 </div></section>
-<section class="sec grey"><div class="wrap two">
+<section class="sec grey"><div class="wrap">
   <h2>${l.kind === "industry" ? "The work behind each name" : "Where each company works from"}</h2>
-  <div class="notes">${rows
-    .map((c) => `<div class="note">${logo(c, 48)}<div><h3>${esc(c.name)}</h3><p>${esc(l.entries[c.slug])}</p><p class="more"><a href="/#${c.slug}">Read the ${esc(c.name)} profile</a></p></div></div>`)
-    .join("")}${l.also ? `<p class="also">${esc(l.also)}</p>` : ""}</div>
+  <p class="sub">Select a name to read the full profile.</p>
+  <ul class="notes">${rows.map((c) => note(c, l.entries[c.slug])).join("")}</ul>
+  ${l.also ? `<p class="also">${esc(l.also)}</p>` : ""}
 </div></section>
 <section class="sec"><div class="wrap two">
   <h2>What to ask before you hire</h2>

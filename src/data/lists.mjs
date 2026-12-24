@@ -1,6 +1,7 @@
 // Industry and region pages. A company appears on a page only if `entries` has
 // a note for it, and the note has to name real work or a real office. Pages use
 // the overall ranking order.
+// Region entries are [place, detail]; industry entries are one text.
 
 export const lists = [
   {
@@ -146,20 +147,20 @@ export const lists = [
     intro: "All of these companies show a Dubai base on their own website. Several design somewhere else, so we say where the team sits.",
     compare: "This is our longest regional list, so pick the two checks that matter most to you.",
     entries: {
-      musemind: "Latifa Towers on Sheikh Zayed Road. Other offices are in Riyadh, Berlin, London, New York and Dhaka.",
-      "digital-of-things": "The Dome Tower in Jumeirah Lakes Towers. There is a second office in London.",
-      rbbi: "The Dome Tower in Jumeirah Lakes Towers, with its own usability lab for testing with users in person.",
-      blink22: "ParkLane Tower in Business Bay. Engineering teams also work from Alexandria and Doha.",
-      tenet: "Digital Park in Dubai Silicon Oasis. It also has teams in Noida and the UK.",
-      lollypop: "Techno Hub 1 in Dubai Silicon Oasis. Most of the company is in India.",
-      "the-first-the-last": "Dubai Production City. The other office is in Miami.",
-      "blue-beetle": "Registered in Dubai since 2004. The team works remotely, so agree early where you will meet.",
-      shakuro: "Dubai Digital Park in Dubai Silicon Oasis, with a US address in Delaware.",
-      tequila: "Tamani Arts Offices in Business Bay. We found no other offices.",
-      moonsight: "Dubai. The team is fewer than ten people, so expect to meet the ones doing the work.",
-      intcore: "Oud Metha. Product design is done by the Cairo office.",
-      mobcoder: "Avenue Gate in DIFC. The company also has offices in the US, India, the UK, Canada and Riyadh.",
-      "lime-or-lemon": "A second studio in Dubai. The main studio is in Istanbul, and the site gives no Dubai street address.",
+      musemind: ["Latifa Towers, Sheikh Zayed Road", "Also in Riyadh, Berlin, London, New York and Dhaka."],
+      "digital-of-things": ["The Dome Tower, Jumeirah Lakes Towers", "There is a second office in London."],
+      rbbi: ["The Dome Tower, Jumeirah Lakes Towers", "It has its own usability lab for testing with users in person."],
+      blink22: ["ParkLane Tower, Business Bay", "Engineering teams also work from Alexandria and Doha."],
+      tenet: ["Digital Park, Dubai Silicon Oasis", "It also has teams in Noida and the UK."],
+      lollypop: ["Techno Hub 1, Dubai Silicon Oasis", "Most of the company is in India."],
+      "the-first-the-last": ["Dubai Production City", "The other office is in Miami."],
+      "blue-beetle": ["Registered in Dubai, works remotely", "In Dubai since 2004. Agree early where you will meet."],
+      shakuro: ["Dubai Digital Park, Dubai Silicon Oasis", "It also has a US address in Delaware."],
+      tequila: ["Tamani Arts Offices, Business Bay", "We found no other offices."],
+      moonsight: ["Dubai", "The team is fewer than ten people, so expect to meet the ones doing the work."],
+      intcore: ["Oud Metha", "Product design is done by the Cairo office."],
+      mobcoder: ["Avenue Gate, DIFC", "It also has offices in the US, India, the UK, Canada and Riyadh."],
+      "lime-or-lemon": ["Dubai, no street address on its site", "This is a second studio. The main one is in Istanbul."],
     },
     ask: [
       ["Who on the team is in Dubai?", "A Dubai address can mean the whole studio or one salesperson. Ask for names and where each person works."],
@@ -177,9 +178,9 @@ export const lists = [
     intro: "Few UI/UX companies are based in Abu Dhabi. One here has its headquarters in the city and two list an office. Dubai teams with Abu Dhabi clients are further down.",
     compare: "For government projects, compare the points for Arabic interfaces and work in UAE first.",
     entries: {
-      musemind: "Headquartered in Dubai. Clutch lists an Abu Dhabi office, but its own website shows Dubai only, so ask who would attend meetings.",
-      tenet: "Gives an address on Hamdan Bin Mohammed Street. It designed the website for IROS, an M42 company in Abu Dhabi.",
-      projecx: "The only company in this directory with its headquarters in Abu Dhabi, on Al Reem Island. ADREC and Hub71 are clients.",
+      musemind: ["Headquartered in Dubai", "Clutch lists an Abu Dhabi office, but its own website shows Dubai only, so ask who would attend meetings."],
+      tenet: ["Hamdan Bin Mohammed Street", "It designed the website for IROS, an M42 company in Abu Dhabi."],
+      projecx: ["Al Reem Island", "The only company in this directory with its headquarters in Abu Dhabi. ADREC and Hub71 are clients."],
     },
     also: "RBBi designed ADIB's iPhone banking app, Digital of Things lists First Abu Dhabi Bank as a client, and Blue Beetle built the bilingual Ali & Sons website. All three are in Dubai, a drive of about 90 minutes.",
     ask: [
@@ -198,8 +199,8 @@ export const lists = [
     intro: "We found two companies in this directory with an address here. For most projects in Sharjah, a Dubai team is close enough to meet in person.",
     compare: "With so few names here, compare their points with the Dubai companies before you decide.",
     entries: {
-      tenet: "Lists an address in Al Majaz 2, Sharjah. Its main office is in Dubai.",
-      mobcoder: "Clutch lists a Sharjah team of two to five people. Its own website shows the DIFC office in Dubai only.",
+      tenet: ["Al Majaz 2, Sharjah", "Its main office is in Dubai."],
+      mobcoder: ["Sharjah, according to Clutch", "Clutch lists a team of two to five people. Its own website shows the DIFC office in Dubai only."],
     },
     also: "If your budget is small, start with the companies that take projects from $5,000 or less: Tenet, Intcore, Tequila, Shakuro and The First The Last. All of them have a Dubai base.",
     ask: [
