@@ -18,7 +18,7 @@ Needs Node 18 or later. Nothing to install.
 | --- | --- |
 | `/` | Full ranking, profiles, hiring guide and FAQs |
 | `/fintech/`, `/government/`, `/real-estate/`, `/healthcare/`, `/ecommerce/`, `/travel-hospitality/` | One industry |
-| `/dubai/`, `/abu-dhabi/`, `/sharjah-northern-emirates/` | One region |
+| `/ui-ux-companies-in-dubai/`, `/ui-ux-companies-in-abu-dhabi/`, `/ui-ux-companies-in-sharjah-northern-emirates/` | One region |
 | `/how-we-rank/` | The six checks and every company's points |
 | `/about/`, `/contact/` | About and contact |
 

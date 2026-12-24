@@ -131,11 +131,11 @@ export const lists = [
     ],
   },
   {
-    slug: "dubai",
+    slug: "ui-ux-companies-in-dubai",
     kind: "region",
     name: "Dubai",
-    h1: "UI/UX Design Companies in Dubai",
-    title: "Top UI/UX Design Companies in Dubai (2027)",
+    h1: "Best UI/UX Design Companies in Dubai 2027",
+    title: "Best UI/UX Design Companies in Dubai 2027",
     description: "UI/UX design companies in Dubai, ranked on UX focus, research, Arabic design, accessibility and reviews, with where each team sits and what it charges.",
     intro: "All of these companies show a Dubai base on their own website. Several design somewhere else, so we say where the team sits.",
     entries: {
@@ -161,11 +161,11 @@ export const lists = [
     ],
   },
   {
-    slug: "abu-dhabi",
+    slug: "ui-ux-companies-in-abu-dhabi",
     kind: "region",
     name: "Abu Dhabi",
-    h1: "UI/UX Design Companies in Abu Dhabi",
-    title: "UI/UX Design Companies in Abu Dhabi (2027)",
+    h1: "Best UI/UX Design Companies in Abu Dhabi 2027",
+    title: "Best UI/UX Design Companies in Abu Dhabi 2027",
     description: "UI/UX design companies with an Abu Dhabi base or office, what each has done for clients in the emirate, and which Dubai companies work there too.",
     intro: "Few UI/UX companies are based in Abu Dhabi. One here has its headquarters in the city and two list an office. Dubai teams with Abu Dhabi clients are further down.",
     entries: {
@@ -181,11 +181,11 @@ export const lists = [
     ],
   },
   {
-    slug: "sharjah-northern-emirates",
+    slug: "ui-ux-companies-in-sharjah-northern-emirates",
     kind: "region",
     name: "Sharjah & Northern Emirates",
-    h1: "UI/UX Design Companies in Sharjah and the Northern Emirates",
-    title: "UI/UX Design Companies in Sharjah, Ajman & RAK (2027)",
+    h1: "Best UI/UX Design Companies in Sharjah & Northern Emirates 2027",
+    title: "Best UI/UX Design Companies in Sharjah & Northern Emirates 2027",
     description: "UI/UX design companies with an address in Sharjah, Ajman or Ras Al Khaimah, and the Dubai companies close enough to work with.",
     intro: "We found two companies in this directory with an address here. For most projects in Sharjah or Ajman, a Dubai team is close enough to meet in person.",
     entries: {
