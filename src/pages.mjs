@@ -239,9 +239,10 @@ const home = page({
 
 <section class="sec ink"><div class="wrap">
   <h2>How to hire a UI/UX design company in UAE</h2>
-  <div class="guide">${guide
-    .map((g) => `<div><h3>${esc(g.h)}</h3>${g.p.map((t) => `<p>${esc(t)}</p>`).join("")}${g.li.length ? `<ul>${g.li.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}</div>`)
-    .join("")}</div>
+  <p class="sub">Six steps, from writing the brief to comparing the quotes.</p>
+  <ol class="guide">${guide
+    .map((g, i) => `<li><span class="num" aria-hidden="true">${i + 1}</span><div><h3>${esc(g.h)}</h3><p>${esc(g.p)}</p></div><div class="do"><b>${esc(g.do)}</b><ul>${g.li.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></div></li>`)
+    .join("")}</ol>
 </div></section>
 
 <section class="sec"><div class="wrap two">

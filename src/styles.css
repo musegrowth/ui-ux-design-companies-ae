@@ -157,12 +157,17 @@ tbody tr:hover { background: var(--grey); }
 .facts dt { color: var(--soft); }
 
 /* Guide */
-.guide { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.75rem clamp(2rem, 6vw, 5rem); margin-top: 2.75rem; }
-.guide p, .guide li { color: #d6d6d6; }
-.guide h3 + p { margin-top: 0.6rem; }
-.guide ul { margin-top: 0.9rem; display: grid; gap: 0.45rem; }
-.guide li { padding-left: 1.25rem; position: relative; }
-.guide li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 7px; height: 7px; background: var(--red); }
+.ink .sub { color: #d6d6d6; }
+.guide { margin-top: 2.25rem; }
+.guide > li { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr) minmax(0, 1.08fr); gap: 0 clamp(1.25rem, 3.5vw, 3rem); padding-block: 1.85rem; border-top: 1px solid #333; }
+.guide > li:last-child { padding-bottom: 0; }
+.num { font: 700 2.75rem/1 var(--head); color: var(--red); }
+.guide p, .guide ul li { color: #d6d6d6; }
+.guide p { margin-top: 0.6rem; text-wrap: pretty; }
+.do b { display: block; line-height: 1.45; }
+.do ul { margin-top: 0.5rem; display: grid; gap: 0.3rem; }
+.do li { padding-left: 1.25rem; position: relative; text-wrap: pretty; }
+.do li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 7px; height: 7px; background: var(--red); }
 
 /* Definition lists, FAQ, notes, prose */
 .checks > div { padding-block: 1.15rem; border-top: 1px solid var(--line); }
@@ -220,7 +225,10 @@ tbody tr:hover { background: var(--grey); }
   .nav [aria-current] { box-shadow: none; font-weight: 600; }
   .menu { position: static; background: none; border: 0; padding: 0 0 0.75rem 0.5rem; }
   .menu a, .menu a:hover, .menu [aria-current] { color: #d6d6d6; background: none; }
-  .guide, .picks, .notes { grid-template-columns: minmax(0, 1fr); }
+  .picks, .notes { grid-template-columns: minmax(0, 1fr); }
+  .guide > li { grid-template-columns: 2.25rem minmax(0, 1fr); gap: 1.25rem 0.75rem; }
+  .num { font-size: 2rem; }
+  .do { grid-column: 2; }
   .foot .wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .foot-lead { grid-column: 1 / -1; }
   .md { display: none; }
