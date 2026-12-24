@@ -144,6 +144,18 @@ const scoreBars = (c) => `<dl class="bars">${checks
   .map((k) => `<div><dt>${k.name}</dt><dd><span class="bar" style="--v:${c.points[k.key] * 10}%"></span><span class="n">${c.points[k.key]}</span></dd></div>`)
   .join("")}</dl>`;
 
+// Sliding row of the places the facts were read. Only list a source we used.
+const sourceItems = [
+  { name: "Clutch", logo: "source-clutch.svg" },
+  { name: "Google Lighthouse", logo: "source-lighthouse.svg" },
+  ...companies,
+];
+const sourceRow = (extra = "") => `<ul${extra}>${sourceItems.map((s) => `<li>${logo(s, 28)}${esc(s.name)}</li>`).join("")}</ul>`;
+const sources = `<section class="from"><div class="wrap split"><div><h2>Where our facts come from</h2>
+  <p class="sub">Clutch for prices and reviews, Google Lighthouse for accessibility, and each company's own website.</p></div>
+  <button class="pause" type="button" hidden>Pause</button></div>
+  <div class="slide">${sourceRow()}${sourceRow(' aria-hidden="true"')}</div></section>`;
+
 // Profiles shown on the home page before the "Show more" button.
 const shown = 6;
 const profile = (c) => `<article class="co" id="${c.slug}">
@@ -219,6 +231,8 @@ const home = page({
   </div>
   ${flip}
 </div></section>
+
+${sources}
 
 <section class="sec"><div class="wrap" data-tabs>
   <div class="split"><h2>Find companies by industry or region</h2>
