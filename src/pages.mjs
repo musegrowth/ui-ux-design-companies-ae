@@ -49,7 +49,7 @@ const navItem = (path, href, label) => `<a href="${href}"${path === href ? ' ari
 const drop = (path, label, items) =>
   `<details><summary>${label}</summary><div class="menu">${items.map((l) => navItem(path, `/${l.slug}/`, esc(l.name))).join("")}</div></details>`;
 
-const mark = `<svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#00843d"/><path fill="#fff" stroke="#fff" stroke-width="1.6" stroke-linejoin="round" d="M9.5 6.2v18.3l4.7-4.3 3 6.6 3.5-1.6-2.9-6.4 6.3-.5z"/></svg>`;
+const mark = `<svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#00843d"/><path fill="#fff" d="M5 6.500a1.500 1.500 0 011.500-1.500h19A1.500 1.500 0 0127 6.500V10H5zM5 12h7v13H6.500A1.500 1.500 0 015 23.500z"/><path fill="#fff" stroke="#00843d" stroke-width="2" stroke-linejoin="round" paint-order="stroke" d="M15 13v15l4-3.500 2.300 5 3.100-1.400-2.300-5 5.300-.400z"/></svg>`;
 
 const header = (path) => `<a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
@@ -91,9 +91,9 @@ ${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" hr
 <meta property="og:image" content="${site.url}/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#000000">
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
