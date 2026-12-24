@@ -109,7 +109,7 @@ if (more && moreBtn) {
   if (location.hash.length > 1) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({ behavior: "instant" });
 }
 
-// Pause button for the sliding row of sources
+// Pause button for the sliding row of platforms
 const slide = document.querySelector(".slide");
 const pause = document.querySelector(".pause");
 if (slide && pause) {

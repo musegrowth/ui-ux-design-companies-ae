@@ -144,17 +144,25 @@ const scoreBars = (c) => `<dl class="bars">${checks
   .map((k) => `<div><dt>${k.name}</dt><dd><span class="bar" style="--v:${c.points[k.key] * 10}%"></span><span class="n">${c.points[k.key]}</span></dd></div>`)
   .join("")}</dl>`;
 
-// Sliding row of the places the facts were read. Only list a source we used.
-const sourceItems = [
-  { name: "Clutch", logo: "source-clutch.svg" },
-  { name: "Google Lighthouse", logo: "source-lighthouse.svg" },
-  ...companies,
+// Sliding row of platforms a reader can use to check a company. These are not
+// the sources of our scores: those are Clutch, Lighthouse and company websites.
+const platforms = [
+  ["Clutch", "clutch"],
+  ["Awwwards", "awwwards"],
+  ["Dribbble", "dribbble"],
+  ["Behance", "behance"],
+  ["Nielsen Norman", "nielsen-norman"],
+  ["UX Collective", "ux-collective"],
+  ["It's Nice That", "its-nice-that"],
+  ["Fast Company", "fast-company"],
+  ["App Store / Play", "app-store", "google-play"],
+  ["Google Maps", "google-maps"],
 ];
-const sourceRow = (extra = "") => `<ul${extra}>${sourceItems.map((s) => `<li>${logo(s, 28)}${esc(s.name)}</li>`).join("")}</ul>`;
-const sources = `<section class="from"><div class="wrap split"><div><h2>Where our facts come from</h2>
-  <p class="sub">Clutch for prices and reviews, Google Lighthouse for accessibility, and each company's own website.</p></div>
+const platformRow = (extra = "") => `<ul${extra}>${platforms.map(([name, ...files]) => `<li>${files.map((f) => logo({ logo: `platform-${f}.png` }, 28)).join("")}${esc(name)}</li>`).join("")}</ul>`;
+const platformSlide = `<section class="from"><div class="wrap split"><div><h2>Check any company yourself</h2>
+  <p class="sub">Ten places to see a company's reviews, work, apps and office, and to read about good design.</p></div>
   <button class="pause" type="button" hidden>Pause</button></div>
-  <div class="slide">${sourceRow()}${sourceRow(' aria-hidden="true"')}</div></section>`;
+  <div class="slide">${platformRow()}${platformRow(' aria-hidden="true"').repeat(2)}</div></section>`;
 
 // Profiles shown on the home page before the "Show more" button.
 const shown = 6;
@@ -232,7 +240,7 @@ const home = page({
   ${flip}
 </div></section>
 
-${sources}
+${platformSlide}
 
 <section class="sec"><div class="wrap" data-tabs>
   <div class="split"><h2>Find companies by industry or region</h2>
