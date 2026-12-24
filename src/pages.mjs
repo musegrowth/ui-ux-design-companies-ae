@@ -42,7 +42,6 @@ const faqs = rawFaqs.map((f) => ({ q: f.q, a: f.a.replace(/{{(\w+)}}/g, (_, k) =
 /* ---------- Pieces ---------- */
 
 const logo = (c, size = 48) => `<img class="logo" src="/logos/${c.logo}" alt="" width="${size}" height="${size}"${size > 40 ? ' loading="lazy"' : ""}>`;
-const host = (u) => new URL(u).hostname.replace(/^www\./, "");
 const np = (v) => (v == null ? '<span class="soft">Not published</span>' : esc(v));
 
 const navItem = (path, href, label) => `<a href="${href}"${path === href ? ' aria-current="page"' : ""}>${label}</a>`;
@@ -148,7 +147,7 @@ const scoreBars = (c) => `<dl class="bars">${checks
 const profile = (c) => `<article class="co" id="${c.slug}">
   <div class="co-head">
     ${logo(c, 56)}
-    <div><h3>${c.rank}. ${esc(c.name)}</h3><a href="${esc(c.website)}" rel="noopener">${host(c.website)}</a></div>
+    <h3>${c.rank}. ${esc(c.name)}</h3>
     <p class="total"><b>${c.score}</b> out of 10</p>
   </div>
   <div class="co-body">
