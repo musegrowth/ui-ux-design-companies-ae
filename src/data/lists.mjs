@@ -11,6 +11,7 @@ export const lists = [
     title: "Fintech UI/UX Design Companies in UAE (2027)",
     description: "UI/UX design companies in UAE with named banking and fintech projects, from Zand and RAKBANK to Raqamyah, plus the questions to ask before you hire.",
     intro: "Each company here has designed something for a bank, a payments company or an investment app, and we name the project.",
+    compare: "For a banking or payments app, compare the points for research evidence and accessibility first.",
     entries: {
       musemind: "Designed the website, app and investor dashboard for Raqamyah, a licensed Saudi crowdfunding platform, and the Abyan Capital stock trading app. Both work fully in Arabic and English.",
       "digital-of-things": "Designed the checkout and platform for Krti, a Kuwaiti fintech, in Arabic and English within three months. First Abu Dhabi Bank and Mashreq are listed as clients.",
@@ -35,6 +36,7 @@ export const lists = [
     title: "Government UI/UX Design Companies in UAE (2027)",
     description: "UI/UX design companies in UAE that have worked on public services, including the UAE Government Portal, RTA Dubai, Salik and ADREC.",
     intro: "Public services have to work for everyone, in two languages, on old phones as well as new ones. These companies have published work on them.",
+    compare: "Everyone has to be able to use a public service, so compare the points for Arabic interfaces and accessibility first.",
     entries: {
       rbbi: "Redesigned the UAE Government Portal after 20 user interviews, and co-designed the RTA Dubai app with the people who use it.",
       blink22: "Redesigned and built the app for Salik, Dubai's road toll operator, with UAE Pass sign-in and full Arabic and English layouts.",
@@ -56,6 +58,7 @@ export const lists = [
     title: "Real Estate UI/UX Design Companies in UAE (2027)",
     description: "UI/UX design companies in UAE with named property projects, including Taameer, Fame Estate, Select Group and ADREC, and what to ask them.",
     intro: "Property sites in UAE have to serve buyers abroad, brokers and residents. These companies have named property clients.",
+    compare: "Property buyers here read in Arabic and English, so compare the points for Arabic interfaces first.",
     entries: {
       musemind: "Redesigned the website for the Qatari developer Taameer after auditing how established Gulf developers present projects, prices and availability.",
       "blue-beetle": "Works with Select Group in Dubai, and real estate makes up 30% of its client mix on Clutch.",
@@ -77,6 +80,7 @@ export const lists = [
     title: "Healthcare UI/UX Design Companies in UAE (2027)",
     description: "UI/UX design companies in UAE with named healthcare projects, including IROS, G42 Healthcare and Recharge IV, and what to ask before you hire.",
     intro: "This is a short list. Few design companies in UAE publish healthcare work, and we left out those that only name it as a sector.",
+    compare: "Patients may be older or unwell when they use your site, so compare the points for accessibility first.",
     entries: {
       musemind: "Designed OstoBuddy, an app for people managing ostomy care, and the booking website for Recharge IV, an at-home therapy service.",
       tenet: "Redesigned the website of IROS, the clinical research company owned by M42 in Abu Dhabi, to WCAG 2. G42 Healthcare is also a client.",
@@ -96,6 +100,7 @@ export const lists = [
     title: "E-commerce UI/UX Design Companies in UAE (2027)",
     description: "UI/UX design companies in UAE with named online shopping projects, including Carrefour, Jumbo and Books Blend, and the questions worth asking.",
     intro: "Every company here has a named shop or shopping platform behind it. The Carrefour study is worth reading even if you hire someone else.",
+    compare: "A shop is easier to fix once designers have watched customers use it, so compare the points for research evidence first.",
     entries: {
       "digital-of-things": "Rebuilt the product categories for Carrefour UAE. The share of shoppers who could find a product went from 31% to 83%.",
       musemind: "Redesigned Seliton, an e-commerce platform used by more than 10,000 online stores.",
@@ -117,6 +122,7 @@ export const lists = [
     title: "Travel & Hospitality UI/UX Companies in UAE (2027)",
     description: "UI/UX design companies in UAE with named hotel, airline and tourism projects, including Rove Hotels, flynas and Emaar Entertainment.",
     intro: "Hotels, airlines and attractions compete with booking sites for every direct sale. These companies have worked on that problem.",
+    compare: "Guests arrive with different languages and habits, so compare the points for research evidence and Arabic interfaces first.",
     entries: {
       musemind: "Designed Arrive, a travel app where people plan trips with AI, build their own or follow shared itineraries.",
       rbbi: "Did UX and UI design for flynas, the Saudi low-cost airline.",
@@ -138,6 +144,7 @@ export const lists = [
     title: "Best UI/UX Design Companies in Dubai 2027",
     description: "UI/UX design companies in Dubai, ranked on UX focus, research, Arabic design, accessibility and reviews, with where each team sits and what it charges.",
     intro: "All of these companies show a Dubai base on their own website. Several design somewhere else, so we say where the team sits.",
+    compare: "This is our longest regional list, so pick the two checks that matter most to you and compare those points.",
     entries: {
       musemind: "Latifa Towers on Sheikh Zayed Road. Other offices are in Riyadh, Berlin, London, New York and Dhaka.",
       "digital-of-things": "The Dome Tower in Jumeirah Lakes Towers. There is a second office in London.",
@@ -168,6 +175,7 @@ export const lists = [
     title: "Best UI/UX Design Companies in Abu Dhabi 2027",
     description: "UI/UX design companies with an Abu Dhabi base or office, what each has done for clients in the emirate, and which Dubai companies work there too.",
     intro: "Few UI/UX companies are based in Abu Dhabi. One here has its headquarters in the city and two list an office. Dubai teams with Abu Dhabi clients are further down.",
+    compare: "If your project is for a government entity, compare the points for Arabic interfaces and work in UAE first.",
     entries: {
       musemind: "Headquartered in Dubai. Clutch lists an Abu Dhabi office, but its own website shows Dubai only, so ask who would attend meetings.",
       tenet: "Gives an address on Hamdan Bin Mohammed Street. It designed the website for IROS, an M42 company in Abu Dhabi.",
@@ -188,6 +196,7 @@ export const lists = [
     title: "Best UI/UX Design Companies in Sharjah 2027",
     description: "UI/UX design companies with an address in Sharjah, what to ask before you hire one, and the Dubai companies close enough to meet in person.",
     intro: "We found two companies in this directory with an address here. For most projects in Sharjah, a Dubai team is close enough to meet in person.",
+    compare: "With so few names here, compare their points with the Dubai companies before you decide.",
     entries: {
       tenet: "Lists an address in Al Majaz 2, Sharjah. Its main office is in Dubai.",
       mobcoder: "Clutch lists a Sharjah team of two to five people. Its own website shows the DIFC office in Dubai only.",

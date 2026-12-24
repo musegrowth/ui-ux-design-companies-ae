@@ -270,7 +270,7 @@ const listPage = (l) => {
   <h1>${esc(l.h1)}</h1><p class="lede">${esc(l.intro)}</p></div></div></section>
 <section class="sec"><div class="wrap">
   <h2>${Num(rows.length)} companies, compared</h2>
-  <p class="sub">They appear in the same order as the <a href="/#ranking">full UAE ranking</a>, with the same scores.</p>
+  <p class="sub">Each score is the average of six checks marked out of ten: UX focus, research evidence, Arabic interfaces, accessibility, client reviews and work in UAE. ${esc(l.compare)} See <a href="/how-we-rank/">how we rank and the points each company received</a>.</p>
   ${table(rows, l.h1)}
 </div></section>
 <section class="sec grey"><div class="wrap two">
