@@ -108,7 +108,7 @@ img { display: block; }
 .two > div > h2 + p { margin-block: 0.75rem; color: var(--soft); }
 
 /* Sliding row of platforms */
-.from { padding-block: clamp(2.25rem, 4vw, 3.25rem) 0; }
+.from { padding-block: clamp(2.25rem, 4vw, 3.25rem); }
 .from h2 { font-size: 1.375rem; }
 .from .sub { margin-top: 0.4rem; }
 .pause { font: 600 0.9375rem/1 var(--body); color: var(--soft); background: none; border: 0; padding: 0.7rem 0; cursor: pointer; text-decoration: underline; text-underline-offset: 0.25em; }

@@ -240,13 +240,6 @@ const home = page({
 
 ${platformSlide}
 
-<section class="sec"><div class="wrap" data-tabs>
-  <div class="split"><h2>Find companies by industry or region</h2>
-  <div role="tablist" aria-label="Browse by" hidden><button role="tab" id="t-ind" aria-controls="p-ind">Industry</button><button role="tab" id="t-reg" aria-controls="p-reg">Region</button></div></div>
-  <div role="tabpanel" id="p-ind" aria-labelledby="t-ind">${picks(industries)}</div>
-  <div role="tabpanel" id="p-reg" aria-labelledby="t-reg">${picks(regions)}</div>
-</div></section>
-
 <section class="sec grey" id="ranking"><div class="wrap">
   <h2>The ${site.year} ranking</h2>
   <p class="sub">Select a company to read its profile. Prices are the minimums each one gives on Clutch.</p>
@@ -263,6 +256,13 @@ ${platformSlide}
     <p>${companies.slice(shown, shown + 3).map((c) => esc(c.name)).join(", ")} and ${num(n - shown - 3)} others</p></div>
     <button class="more-btn" type="button" aria-controls="more" aria-expanded="true" data-more="Show ${n - shown} more companies" data-less="Show fewer companies"></button>
   </div>
+</div></section>
+
+<section class="sec grey"><div class="wrap" data-tabs>
+  <div class="split"><h2>Find companies by industry or region</h2>
+  <div role="tablist" aria-label="Browse by" hidden><button role="tab" id="t-ind" aria-controls="p-ind">Industry</button><button role="tab" id="t-reg" aria-controls="p-reg">Region</button></div></div>
+  <div role="tabpanel" id="p-ind" aria-labelledby="t-ind">${picks(industries)}</div>
+  <div role="tabpanel" id="p-reg" aria-labelledby="t-reg">${picks(regions)}</div>
 </div></section>
 
 <section class="sec ink"><div class="wrap">
