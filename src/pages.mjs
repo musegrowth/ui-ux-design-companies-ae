@@ -189,7 +189,7 @@ const both = (en, ar) => `data-en="${esc(en)}" data-ar="${ar}">${esc(en)}`;
 const flip = `<div class="demo">
   <div class="flip-switch" role="group" aria-label="Panel language" hidden><button type="button" data-lang="en" aria-pressed="true">English</button><button type="button" data-lang="ar" aria-pressed="false" lang="ar">العربية</button></div>
   <div class="flip" lang="en" dir="ltr">
-    <p class="flip-h" ${both(`Top five in UAE, ${site.year}`, `أفضل خمس شركات في الإمارات ${site.year}`)}</p>
+    <p class="flip-h" ${both("Top agencies in UAE", "أفضل الوكالات في الإمارات")}</p>
     <ol>${companies
       .slice(0, 5)
       .map((c) => `<li><a href="#${c.slug}">${logo(c, 40)}<span class="who"><b dir="ltr">${esc(c.name)}</b><small ${both(c.city, cityAr[c.city])}</small></span><span class="pt"><i style="--v:${c.total * 10}%"></i><b>${c.score}</b></span></a></li>`)
